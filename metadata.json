@@ -1,0 +1,8 @@
+{
+  "name": "YOUNIT13",
+  "description": "A world-class AI assistant powered by Gemini 3, featuring a sleek modern interface, real-time streaming, image recognition, and web-grounded search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

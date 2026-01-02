@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOUNIT13 | VISIONARY AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@300;400;500;600;700;900&display=swap');
+        
+        :root {
+            --vision-bg: #0a0a0c;
+            --vision-text: #e3e3e3;
+            --vision-accent: #3b82f6;
+        }
+
+        .light-mode {
+            --vision-bg: #f1f5f9;
+            --vision-text: #0f172a;
+            --vision-accent: #2563eb;
+        }
+
+        body {
+            font-family: 'Courier Prime', monospace;
+            background-color: var(--vision-bg);
+            color: var(--vision-text);
+            transition: background-color 0.8s cubic-bezier(0.4, 0, 0.2, 1), color 0.8s ease;
+        }
+
+        .visionary-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .visionary-hover:hover {
+            box-shadow: 0 10px 40px -10px var(--vision-accent);
+            transform: translateY(-4px) scale(1.01);
+            filter: brightness(1.1);
+        }
+
+        .typewriter-text {
+            font-family: 'Courier Prime', monospace;
+        }
+
+        @keyframes materialize {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .animate-materialize {
+            animation: materialize 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        .jailbreak-active {
+            animation: glitch 0.2s infinite;
+            color: #ef4444 !important;
+            text-shadow: 3px 0 #000, -3px 0 #000;
+        }
+
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            25% { transform: translate(-3px, 3px); }
+            50% { transform: translate(-3px, -3px); }
+            75% { transform: translate(3px, 3px); }
+            100% { transform: translate(0); }
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Large Shadow Definitions */
+        .shadow-3xl { box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.5); }
+        .shadow-4xl { box-shadow: 0 35px 80px -20px rgba(0, 0, 0, 0.7); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+<body class="overflow-hidden">
+    <div id="root"></div>
+</body>
+</html>
